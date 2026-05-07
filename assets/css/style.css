@@ -1,0 +1,123 @@
+:root {
+    --kinder-red: #e30613;
+    --kinder-blue: #0072bc;
+    --light-gray: #f4f4f9;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    color: #333;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+/* Navegación */
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem 5%;
+    align-items: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav img { height: 60px; width: auto; }
+
+.nav-link { text-decoration: none; color: var(--kinder-red); font-weight: bold; margin-right: 20px; }
+
+/* Hero Section */
+.hero { display: flex; padding: 60px 5%; align-items: center; flex-wrap: wrap; gap: 40px; background: #fff; }
+.hero-text { flex: 1; min-width: 320px; }
+.hero-text h1 { font-size: 3.5rem; color: var(--kinder-red); line-height: 1.1; margin-bottom: 20px; }
+.blue-text { color: var(--kinder-blue); }
+.hero-image { flex: 1; text-align: center; }
+.hero-image img { width: 100%; max-width: 480px; border-radius: 20px; box-shadow: 0 20px 40px rgba(0,0,0,0.1); }
+
+/* Botones */
+.btn {
+    padding: 15px 30px;
+    background: var(--kinder-blue);
+    color: white;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: bold;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.btn:hover { transform: scale(1.05); }
+.btn-red { background: var(--kinder-red); }
+
+/* Características */
+.features {
+    display: flex;
+    justify-content: space-around;
+    background: var(--kinder-red);
+    color: white;
+    padding: 60px 5%;
+    text-align: center;
+    flex-wrap: wrap;
+}
+
+.feature-card { flex: 1; min-width: 250px; padding: 20px; }
+.icon { font-size: 3rem; margin-bottom: 15px; }
+
+/* Secciones de Imágenes */
+.app-section { padding: 80px 5%; display: flex; gap: 40px; align-items: center; flex-wrap: wrap; }
+.app-images { flex: 1; display: flex; gap: 15px; }
+.app-images img { width: 48%; border-radius: 15px; box-shadow: 0 10px 20px rgba(0,0,0,0.05); }
+.app-content { flex: 1; min-width: 300px; }
+.app-content h2 { font-size: 2.5rem; color: var(--kinder-blue); margin-bottom: 20px; }
+
+.avatares { text-align: center; padding: 80px 5%; background: var(--light-gray); }
+.avatares h2 { margin-bottom: 30px; color: var(--kinder-red); font-size: 2.5rem; }
+.avatares img { width: 100%; max-width: 900px; border-radius: 20px; }
+
+.final-section { text-align: center; padding: 80px 5%; }
+.final-section img { width: 100%; max-width: 800px; border-radius: 20px; margin-bottom: 20px; }
+
+/* Footer y Redes Sociales */
+footer {
+    background: #222;
+    color: white;
+    padding: 40px 5%;
+    text-align: center;
+}
+
+.footer-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.social-links {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+}
+
+.social-links a {
+    display: inline-block;
+    transition: transform 0.3s ease;
+}
+
+.social-links a:hover {
+    transform: translateY(-5px);
+}
+
+.social-links img {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+}
+
+@media (max-width: 768px) {
+    .hero-text h1 { font-size: 2.5rem; }
+    nav { flex-direction: column; gap: 15px; }
+}
